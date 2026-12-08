@@ -1,0 +1,10 @@
+# GitHub Pages publishes the live catalogue and current APK delivery.
+# These superseded large trial APKs are retained unchanged in Git.
+# Only their old Pages copies are excluded to stay below the 1 GB site limit.
+exclude:
+  - "downloads/masha-trial-100-34efddac6c5de820.apk"
+  - "downloads/masha-trial-101-4d8f6339494ac69e.apk"
+  - "downloads/masha-trial-102-969e8915cf646085.apk"
+  - "mirror/masha-trial-100-34efddac6c5de820.apk"
+  - "mirror/masha-trial-101-4d8f6339494ac69e.apk"
+  - "mirror/masha-trial-102-969e8915cf646085.apk"
